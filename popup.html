@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      width: 340px;
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1e293b;
+      background: #f8fafc;
+    }
+    h2 {
+      margin: 0 0 12px 0;
+      font-size: 16px;
+      color: #0f172a;
+    }
+    .primary-btn {
+      width: 100%;
+      padding: 10px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    .primary-btn:hover {
+      background: #1d4ed8;
+    }
+    .actions-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .secondary-btn {
+      flex: 1;
+      padding: 8px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      color: #334155;
+    }
+    .secondary-btn:hover {
+      background: #f1f5f9;
+    }
+    .danger-btn {
+      color: #dc2626;
+    }
+    #list {
+      max-height: 280px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 10px;
+      font-size: 12px;
+    }
+    .card-comment {
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #0f172a;
+    }
+    .card-selector {
+      font-family: monospace;
+      font-size: 10px;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 3px 5px;
+      border-radius: 3px;
+      word-break: break-all;
+      margin-bottom: 4px;
+    }
+    .card-meta {
+      font-size: 10px;
+      color: #64748b;
+    }
+    .empty {
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h2>PinSpec</h2>
+  <button id="pickBtn" class="primary-btn">+ Select Element on Page</button>
+
+  <div class="actions-row">
+    <button id="exportBtn" class="secondary-btn">Export HTML Report</button>
+    <button id="clearBtn" class="secondary-btn danger-btn">Clear All</button>
+  </div>
+
+  <div id="list"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
